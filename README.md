@@ -25,19 +25,19 @@ A production-ready CLI chatbot with sliding-window memory management, persona sw
 
 ### 1. Clone the repository
 ```bash
-git clone <your-repo-url>
-cd chatbot-cli
+git clone https://github.com/prudvireddyNS/Conversational-Chatbot-with-HuggingFace.git
+cd Conversational-Chatbot-with-HuggingFace
 ```
 
 ### 2. Create virtual environment
 ```bash
-python -m venv cli
+python -m venv venv
 
 # Linux/Mac
-source cli/bin/activate
+source venv/bin/activate
 
 # Windows
-cli\Scripts\activate
+venv\Scripts\activate
 ```
 
 ### 3. Install dependencies
